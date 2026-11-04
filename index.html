@@ -1,223 +1,164 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Muqadas Jamil - Digital Marketing Specialist</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080b14">
+    <meta name="description" content="Muqadas Jamil is a BS-IT student, web developer and content writer with professional experience in digital marketing and lead generation.">
+    <meta property="og:title" content="Muqadas Jamil | BS-IT & Digital Craft">
+    <meta property="og:description" content="BS-IT student, web developer and content writer based in Lahore, Pakistan.">
+    <meta property="og:type" content="website">
+    <title>Muqadas Jamil | BS-IT & Digital Craft</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="portfolio.css">
+    <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js","gsap":"https://cdn.jsdelivr.net/npm/gsap@3.12.5/+esm","gsap/ScrollTrigger":"https://cdn.jsdelivr.net/npm/gsap@3.12.5/ScrollTrigger.js/+esm"}}</script>
 </head>
-
 <body>
-    <header class="header">
-        <nav class="navbar">
-            <div class="logo">MJ.</div>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <div class="hamburger">
-                <i class="fas fa-bars"></i>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <nav class="nav-shell" aria-label="Main navigation">
+            <a class="wordmark" href="#home" aria-label="Muqadas Jamil, home">MJ<span>.</span></a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation"><span></span><span></span></button>
+            <div class="nav-links" id="nav-links">
+                <a href="#about">About</a><a href="#skills">Strengths</a><a href="#tools">Tools</a><a href="#experience">Experience</a><a href="#projects">Selected work</a>
+                <a class="nav-download" href="Muqadas.CV.pdf" download="Muqadas-Jamil-CV.pdf">Download CV <span aria-hidden="true">↓</span></a>
+                <a class="nav-contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
             </div>
         </nav>
     </header>
 
-    <main>
-        <!-- Hero Section -->
-        <section id="home" class="hero">
-            <div class="container hero-container">
-                <div class="hero-text animate-fade-right">
-                    <h1>Digital Marketing &<br>Growth Specialist</h1>
-                    <p class="hero-subtitle">Practical digital marketing and lead generation for real businesses.</p>
-                    <div class="hero-buttons">
-                        <a href="#projects" class="btn btn-primary">View Work</a>
-                        <a href="#contact" class="btn btn-outline">Contact Me</a>
-                    </div>
-                </div>
-                <div class="hero-image animate-fade-left">
-                    <img src="profile.jpg" alt="Muqadas Jamil" class="profile-img">
-                </div>
+    <main id="main">
+        <section class="hero section-wrap" id="home" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow hero-eyebrow"><span class="status-dot"></span> BS-IT · DIGITAL CRAFT</p>
+                <h1 id="hero-title" aria-label="MUQADAS JAMIL"><span class="name-line">MUQADAS</span><span class="name-line name-line-last"><span class="name-outline">JAMIL</span><sup>®</sup></span></h1>
+                <p class="hero-role" aria-label="BS-IT Student | Web Developer | Content Writer"><span class="role-rotator" aria-hidden="true">BS-IT Student</span></p>
+                <p class="hero-intro">A technology enthusiast with a strong academic foundation in Information Technology, Database Management and Web Development, combined with one year of professional experience.</p>
+                <div class="hero-actions"><a class="button button-primary" href="#projects">Explore selected work <span aria-hidden="true">↘</span></a><a class="button button-download" href="Muqadas.CV.pdf" download="Muqadas-Jamil-CV.pdf">Download CV <span aria-hidden="true">↓</span></a><a class="text-link" href="mailto:jmuqadas63@gmail.com">Get in touch <span aria-hidden="true">↗</span></a></div>
+                <div class="hero-meta"><span>BASED IN LAHORE, PAKISTAN</span><span>01 YEAR PROFESSIONAL EXPERIENCE</span></div>
+            </div>
+            <div class="hero-stage" aria-label="Interactive abstract 3D orbital sculpture">
+                <div class="stage-grid"></div><div class="stage-label stage-label-top">FIG. 01 / FORM STUDY</div>
+                <canvas id="hero-canvas" aria-hidden="true"></canvas>
+                <div class="orbit-caption"><span>DESIGNING AT THE INTERSECTION</span><b>OF LOGIC &amp; STORY</b></div>
+                <div class="stage-label stage-label-bottom">MOVE POINTER TO INTERACT <span>+</span></div>
+            </div>
+            <a class="scroll-cue" href="#about"><span>SCROLL TO EXPLORE</span><b aria-hidden="true">↓</b></a>
+        </section>
+
+        <section class="about section-wrap section-line" id="about" aria-labelledby="about-title">
+            <div class="section-index"><span>01</span> / PROFILE</div>
+            <div class="about-layout"><figure class="profile-figure"><img src="profile.jpg" alt="Portrait of Muqadas Jamil" fetchpriority="high"><figcaption><span>MUQADAS JAMIL</span><span>LAHORE · PAKISTAN</span></figcaption></figure><h2 id="about-title">Curiosity, shaped<br>into <span>useful work.</span></h2><div class="about-copy"><p class="large-copy">I bring a thoughtful mix of technical learning and hands-on communication experience to every project.</p><p>My BS-IT studies at the University of Management &amp; Technology sit alongside practical work in digital marketing, content creation and lead generation. I enjoy making complex ideas clear, useful and human.</p><div class="about-facts"><div><strong>01<span>+</span></strong><small>YEAR IN PRACTICE</small></div><div><strong>IT</strong><small>ACADEMIC FOUNDATION</small></div><div><strong>01</strong><small>UNIVERSITY · UMT</small></div></div></div></div>
+        </section>
+
+        <section class="strengths section-wrap section-line" id="skills" aria-labelledby="strengths-title">
+            <div class="section-index"><span>02</span> / ACADEMIC STRENGTHS</div>
+            <div class="section-heading"><h2 id="strengths-title">The building<br><span>blocks.</span></h2><p>Foundational subjects that inform how I think, build and communicate.</p></div>
+            <div class="strength-grid">
+                <article class="strength-tile strength-feature"><span class="tile-number">01 / DATA</span><div class="db-visual" aria-hidden="true"><i></i><i></i><i></i><b></b></div><h3>Database<br>Management</h3><p>DBMS</p><span class="tile-cross">+</span></article>
+                <article class="strength-tile strength-computer"><span class="tile-number">02 / SYSTEMS</span><div class="circuit-mark" aria-hidden="true">{ }</div><h3>Computer<br>Science</h3><span class="tile-cross">+</span></article>
+                <article class="strength-tile strength-html"><span class="tile-number">03 / STRUCTURE</span><div class="code-mark" aria-hidden="true">&lt;/&gt;</div><h3>HTML</h3><span class="tile-cross">+</span></article>
+                <article class="strength-tile strength-css"><span class="tile-number">04 / PRESENTATION</span><div class="css-mark" aria-hidden="true">#</div><h3>CSS</h3><span class="tile-cross">+</span></article>
             </div>
         </section>
 
-        <!-- About Section -->
-        <section id="about" class="section">
-            <div class="container">
-                <h2 class="section-title animate-up">Professional Summary</h2>
-                <div class="about-content animate-up">
-                    <p>Results-driven Digital Marketing professional with 1 year of hands-on experience in social
-                        media marketing, graphic design, email campaigns, and WhatsApp outreach. Currently a
-                        5th-semester student at the University of Management & Technology (UMT), with strong
-                        communication skills and practical experience in lead generation and customer engagement.
-                    </p>
-                </div>
+        <section class="capabilities section-wrap section-line" aria-labelledby="capabilities-title">
+            <div class="section-index"><span>03</span> / CAPABILITIES</div>
+            <div class="capability-layout"><h2 id="capabilities-title">A versatile<br><span>toolkit.</span></h2><div class="capability-content"><p>Technical foundations meet clear, considered communication.</p><div class="skill-list"><span>HTML</span><span>CSS</span><span>Database Management</span><span>Frontend Development</span><span>Web Design</span><span>Content Writing</span><span>Technical Documentation</span><span>Research Writing</span><span>Social Media</span><span>Email Campaigns</span><span>Lead Generation</span><span>Client Communication</span></div></div></div>
+        </section>
+
+        <section class="tools-section section-wrap section-line" id="tools" aria-labelledby="tools-title">
+            <div class="section-index"><span>04</span> / DIGITAL WORKBENCH</div>
+            <div class="section-heading"><h2 id="tools-title">Tools &amp;<br><span>Technologies.</span></h2><p>A practical ecosystem spanning development, IT, communication and digital campaigns.</p></div>
+            <div class="tools-ecosystem">
+                <article class="tool-category tool-development" data-tilt>
+                    <header><span class="tool-category-index">01 / BUILD</span><h3>Development &amp; Programming</h3></header>
+                    <div class="tool-list">
+                        <div class="tool-token"><span class="tool-mark"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="" loading="lazy"><b>VS</b></span><span>VS Code</span></div>
+                        <div class="tool-token"><span class="tool-mark"><img src="https://cdn.simpleicons.org/cursor" alt="" loading="lazy"><b>Cu</b></span><span>Cursor</span></div>
+                        <div class="tool-token"><span class="tool-mark tool-monogram">GA</span><span>Google<br>Antigravity</span></div>
+                        <div class="tool-token"><span class="tool-mark"><img src="https://cdn.simpleicons.org/react" alt="" loading="lazy"><b>Re</b></span><span>React</span></div>
+                        <div class="tool-token"><span class="tool-mark"><img src="https://cdn.simpleicons.org/nodedotjs" alt="" loading="lazy"><b>NJ</b></span><span>Node.js</span></div>
+                        <div class="tool-token"><span class="tool-mark"><img src="https://cdn.simpleicons.org/html5" alt="" loading="lazy"><b>H5</b></span><span>HTML5</span></div>
+                        <div class="tool-token"><span class="tool-mark"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="" loading="lazy"><b>C3</b></span><span>CSS3</span></div>
+                        <div class="tool-token"><span class="tool-mark"><img src="https://cdn.simpleicons.org/javascript" alt="" loading="lazy"><b>JS</b></span><span>JavaScript</span></div>
+                    </div>
+                </article>
+                <article class="tool-category tool-database" data-tilt>
+                    <header><span class="tool-category-index">02 / DATA</span><h3>Database &amp; Backend</h3></header>
+                    <div class="tool-list">
+                        <div class="tool-token"><span class="tool-mark"><img src="https://cdn.simpleicons.org/mysql" alt="" loading="lazy"><b>My</b></span><span>MySQL</span></div>
+                        <div class="tool-token"><span class="tool-mark"><img src="https://cdn.simpleicons.org/mysql" alt="" loading="lazy"><b>My</b></span><span>MySQL<br>Workbench</span></div>
+                        <div class="tool-token"><span class="tool-mark"><img src="https://cdn.simpleicons.org/neon" alt="" loading="lazy"><b>Ne</b></span><span>Neon</span></div>
+                    </div>
+                </article>
+                <article class="tool-category tool-network" data-tilt>
+                    <header><span class="tool-category-index">03 / CONNECT</span><h3>Networking &amp; IT</h3></header>
+                    <div class="tool-list">
+                        <div class="tool-token"><span class="tool-mark"><img src="https://cdn.simpleicons.org/cisco" alt="" loading="lazy"><b>Ci</b></span><span>Cisco Packet<br>Tracer</span></div>
+                        <div class="tool-token"><span class="tool-mark"><img src="https://cdn.simpleicons.org/git" alt="" loading="lazy"><b>Gi</b></span><span>Git</span></div>
+                        <div class="tool-token"><span class="tool-mark"><img src="https://cdn.simpleicons.org/github" alt="" loading="lazy"><b>GH</b></span><span>GitHub</span></div>
+                    </div>
+                </article>
+                <article class="tool-category tool-ai" data-tilt>
+                    <header><span class="tool-category-index">04 / THINK</span><h3>AI &amp; Productivity</h3></header>
+                    <div class="tool-list">
+                        <div class="tool-token"><span class="tool-mark"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v14/icons/openai.svg" alt="" loading="lazy"><b>AI</b></span><span>ChatGPT</span></div>
+                        <div class="tool-token"><span class="tool-mark"><img src="https://cdn.simpleicons.org/googlegemini" alt="" loading="lazy"><b>Ge</b></span><span>Google Gemini</span></div>
+                        <div class="tool-token"><span class="tool-mark"><img src="https://cdn.simpleicons.org/anthropic" alt="" loading="lazy"><b>Cl</b></span><span>Claude</span></div>
+                        <div class="tool-token"><span class="tool-mark"><img src="https://cdn.simpleicons.org/deepseek" alt="" loading="lazy"><b>DS</b></span><span>DeepSeek</span></div>
+                        <div class="tool-token"><span class="tool-mark"><img src="https://cdn.simpleicons.org/perplexity" alt="" loading="lazy"><b>Pe</b></span><span>Perplexity</span></div>
+                        <div class="tool-token"><span class="tool-mark tool-monogram">MC</span><span>Microsoft Copilot</span></div>
+                    </div>
+                </article>
+                <article class="tool-category tool-marketing" data-tilt>
+                    <header><span class="tool-category-index">05 / REACH</span><h3>Digital Marketing &amp; Analytics</h3></header>
+                    <div class="tool-list">
+                        <div class="tool-token"><span class="tool-mark"><img src="https://cdn.simpleicons.org/meta" alt="" loading="lazy"><b>Me</b></span><span>Meta Ads<br>Manager</span></div>
+                        <div class="tool-token"><span class="tool-mark"><img src="https://cdn.simpleicons.org/googleanalytics" alt="" loading="lazy"><b>GA</b></span><span>Google<br>Analytics 4</span></div>
+                        <div class="tool-token"><span class="tool-mark"><img src="https://cdn.simpleicons.org/googlesearchconsole" alt="" loading="lazy"><b>GSC</b></span><span>Google Search<br>Console</span></div>
+                        <div class="tool-token"><span class="tool-mark"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v14/icons/canva.svg" alt="" loading="lazy"><b>Ca</b></span><span>Canva</span></div>
+                        <div class="tool-token"><span class="tool-mark tool-monogram">EM</span><span>Email<br>Marketing</span></div>
+                    </div>
+                </article>
+                <article class="tool-category tool-hosting" data-tilt>
+                    <header><span class="tool-category-index">06 / SHIP</span><h3>Deployment &amp; Hosting</h3></header>
+                    <div class="tool-list">
+                        <div class="tool-token"><span class="tool-mark"><img src="https://cdn.simpleicons.org/vercel" alt="" loading="lazy"><b>Ve</b></span><span>Vercel</span></div>
+                        <div class="tool-token"><span class="tool-mark"><img src="https://cdn.simpleicons.org/render" alt="" loading="lazy"><b>Re</b></span><span>Render</span></div>
+                        <div class="tool-token"><span class="tool-mark"><img src="https://cdn.simpleicons.org/railway" alt="" loading="lazy"><b>Ra</b></span><span>Railway</span></div>
+                        <div class="tool-token"><span class="tool-mark"><img src="https://cdn.simpleicons.org/netlify" alt="" loading="lazy"><b>Ne</b></span><span>Netlify</span></div>
+                    </div>
+                </article>
             </div>
         </section>
 
-        <!-- Skills Section -->
-        <section id="skills" class="section bg-light">
-            <div class="container">
-                <h2 class="section-title animate-up">Skills & Expertise</h2>
-                <div class="skills-grid">
-                    <!-- Skill Cards -->
-                    <div class="card skill-card animate-up">
-                        <i class="fas fa-bullhorn icon"></i>
-                        <h3>Digital Marketing</h3>
-                    </div>
-                    <div class="card skill-card animate-up">
-                        <i class="fas fa-share-alt icon"></i>
-                        <h3>Social Media</h3>
-                    </div>
-                    <div class="card skill-card animate-up">
-                        <i class="fas fa-envelope icon"></i>
-                        <h3>Email Marketing</h3>
-                    </div>
-                    <div class="card skill-card animate-up">
-                        <i class="fab fa-whatsapp icon"></i>
-                        <h3>WhatsApp Marketing</h3>
-                    </div>
-                    <div class="card skill-card animate-up">
-                        <i class="fas fa-filter icon"></i>
-                        <h3>Lead Generation</h3>
-                    </div>
-                    <div class="card skill-card animate-up">
-                        <i class="fas fa-paint-brush icon"></i>
-                        <h3>Graphic Design</h3>
-                    </div>
-                    <div class="card skill-card animate-up">
-                        <i class="fas fa-pen-nib icon"></i>
-                        <h3>Content Creation</h3>
-                    </div>
-                    <div class="card skill-card animate-up">
-                        <i class="fas fa-users icon"></i>
-                        <h3>Communication</h3>
-                    </div>
-                </div>
+        <section class="experience section-wrap section-line" id="experience" aria-labelledby="experience-title">
+            <div class="section-index"><span>04</span> / EXPERIENCE</div>
+            <div class="section-heading"><h2 id="experience-title">Work with<br><span>intention.</span></h2><p>Practical experience built through collaboration, outreach and content.</p></div>
+            <article class="experience-entry"><div class="experience-duration"><strong>01</strong><span>YEAR<br>EXPERIENCE</span></div><div class="experience-main"><div class="experience-title"><div><p class="eyebrow">PROFESSIONAL EXPERIENCE</p><h3>Digital Marketing Executive</h3><p class="company-name">Xaibridge</p></div><span class="experience-arrow" aria-hidden="true">↗</span></div><p class="experience-description">A hands-on role spanning digital marketing, content creation, outreach and communication.</p><ul class="experience-points"><li>Managed social media marketing and content strategy.</li><li>Created visual assets using Canva and Photoshop.</li><li>Executed email campaigns and WhatsApp outreach.</li><li>Supported lead generation and client communication.</li></ul><div class="tag-row"><span>CONTENT</span><span>DIGITAL MARKETING</span><span>LEAD GENERATION</span><span>COMMUNICATION</span></div></div></article>
+            <article class="experience-entry academic-entry"><div class="experience-duration"><strong>UMT</strong><span>ACADEMIC<br>COMMUNITY</span></div><div class="experience-main"><div class="experience-title"><div><p class="eyebrow">PEER LEARNING</p><h3>Academic / Peer Tutoring</h3><p class="company-name">University of Management &amp; Technology</p></div><span class="experience-arrow" aria-hidden="true">↗</span></div><p class="experience-description">Supported fellow students through one-to-one and group tutoring, translating challenging concepts into approachable explanations.</p><div class="tag-row"><span>MENTORING</span><span>COMMUNICATION</span><span>COLLABORATION</span></div></div></article>
+        </section>
+
+        <section class="projects section-wrap section-line" id="projects" aria-labelledby="projects-title">
+            <div class="section-index"><span>05</span> / SELECTED WORK</div>
+            <div class="section-heading"><h2 id="projects-title">Ideas into<br><span>practice.</span></h2><p>A selection of work from my existing portfolio. Reach out for more context on a project.</p></div>
+            <div class="project-grid">
+                <article class="project-card" data-tilt><a class="project-image" href="mailto:jmuqadas63@gmail.com?subject=Social%20Media%20Campaign" aria-label="Ask about the Social Media Campaign"><img src="project1.png" alt="Social media campaign concept artwork" loading="lazy"><span class="project-open" aria-hidden="true">↗</span></a><div class="project-details"><div><span class="project-number">01 — CAMPAIGN</span><h3>Social Media Campaign</h3><p>Social content and campaign work for a local retail brand. The original portfolio reports a 40% increase in engagement.</p></div><a class="project-link" href="mailto:jmuqadas63@gmail.com?subject=Social%20Media%20Campaign" aria-label="Email about Social Media Campaign">↗</a><div class="tag-row"><span>SOCIAL MEDIA</span><span>CONTENT STRATEGY</span><span>CREATIVE</span></div></div></article>
+                <article class="project-card" data-tilt><a class="project-image" href="mailto:jmuqadas63@gmail.com?subject=Lead%20Generation%20Strategy" aria-label="Ask about the Lead Generation Strategy"><img src="project2.png" alt="Email outreach and newsletter concept artwork" loading="lazy"><span class="project-open" aria-hidden="true">↗</span></a><div class="project-details"><div><span class="project-number">02 — OUTREACH</span><h3>Lead Generation Strategy</h3><p>Targeted email outreach. The original portfolio reports more than 50 qualified leads.</p></div><a class="project-link" href="mailto:jmuqadas63@gmail.com?subject=Lead%20Generation%20Strategy" aria-label="Email about Lead Generation Strategy">↗</a><div class="tag-row"><span>EMAIL</span><span>LEAD GENERATION</span><span>RESEARCH</span></div></div></article>
+                <article class="project-card" data-tilt><a class="project-image" href="mailto:jmuqadas63@gmail.com?subject=Brand%20Identity%20Design" aria-label="Ask about the Brand Identity Design"><img src="project3.png" alt="Brand identity framework concept artwork" loading="lazy"><span class="project-open" aria-hidden="true">↗</span></a><div class="project-details"><div><span class="project-number">03 — IDENTITY</span><h3>Brand Identity Design</h3><p>Visual assets and brand guidelines created for a startup.</p></div><a class="project-link" href="mailto:jmuqadas63@gmail.com?subject=Brand%20Identity%20Design" aria-label="Email about Brand Identity Design">↗</a><div class="tag-row"><span>BRAND DESIGN</span><span>VISUAL ASSETS</span><span>GUIDELINES</span></div></div></article>
             </div>
         </section>
 
-        <!-- Experience Section -->
-        <section id="experience" class="section">
-            <div class="container">
-                <h2 class="section-title animate-up">Professional Experience</h2>
-                <div class="timeline">
-                    <div class="timeline-item animate-up">
-                        <div class="timeline-date">1 Year Experience</div>
-                        <div class="timeline-content">
-                            <h3>Digital Marketing Executive</h3>
-                            <h4>Xaibridge</h4>
-                            <ul>
-                                <li>Managed social media marketing and content strategy.</li>
-                                <li>Designed creatives using Canva / Photoshop.</li>
-                                <li>Executed email marketing campaigns.</li>
-                                <li>Handled WhatsApp marketing and lead outreach.</li>
-                                <li>Assisted in lead generation and client communication.</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="timeline-item animate-up">
-                        <div class="timeline-date">Academic</div>
-                        <div class="timeline-content">
-                            <h3>Academic / Peer Tutoring Experience</h3>
-                            <h4>University of Management & Technology (UMT)</h4>
-                            <ul>
-                                <li>Delivered one-on-one and group tutoring to support student learning.</li>
-                                <li>Simplified complex concepts for better understanding.</li>
-                                <li>Strengthened communication, leadership, and mentoring skills.</li>
-                                <li>Contributed to improved academic performance through collaborative support.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <section class="education section-wrap section-line" aria-labelledby="education-title">
+            <div class="section-index"><span>06</span> / EDUCATION</div><div class="education-layout"><h2 id="education-title">Learning in<br><span>progress.</span></h2><article class="education-entry"><span class="education-mark">UMT<span>↗</span></span><div><p class="eyebrow">UNDERGRADUATE STUDIES</p><h3>BS Information Technology</h3><p>University of Management &amp; Technology (UMT)</p><span class="education-note">Degree in progress · Lahore, Pakistan</span></div></article></div>
         </section>
 
-        <!-- Projects Section -->
-        <section id="projects" class="section bg-light">
-            <div class="container">
-                <h2 class="section-title animate-up">Selected Projects</h2>
-                <div class="projects-grid">
-                    <!-- Project 1 -->
-                    <div class="card project-card animate-up">
-                        <div class="project-img-placeholder"></div>
-                        <div class="project-info">
-                            <h3>Social Media Campaign</h3>
-                            <p>Increased engagement by 40% for a local retail brand.</p>
-                            <a href="#" class="btn-text">View Details</a>
-                        </div>
-                    </div>
-                    <!-- Project 2 -->
-                    <div class="card project-card animate-up">
-                        <div class="project-img-placeholder"></div>
-                        <div class="project-info">
-                            <h3>Lead Gen Strategy</h3>
-                            <p>Generated 50+ qualified leads via targeted email outreach.</p>
-                            <a href="#" class="btn-text">View Details</a>
-                        </div>
-                    </div>
-                    <!-- Project 3 -->
-                    <div class="card project-card animate-up">
-                        <div class="project-img-placeholder"></div>
-                        <div class="project-info">
-                            <h3>Brand Identity Design</h3>
-                            <p>Created visual assets and guidelines for a startup.</p>
-                            <a href="#" class="btn-text">View Details</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Education Section -->
-        <section id="education" class="section">
-            <div class="container">
-                <h2 class="section-title animate-up">Education</h2>
-                <div class="card education-card animate-up">
-                    <h3>Bachelor's Degree (In Progress)</h3>
-                    <h4>University of Management & Technology (UMT)</h4>
-                    <p>5th Semester</p>
-                    <p class="highlight">CGPA: 3.60 / 4.00</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section id="contact" class="section contact-section">
-            <div class="container">
-                <h2 class="section-title text-white animate-up">Get In Touch</h2>
-                <div class="contact-grid animate-up">
-                    <div class="contact-item">
-                        <i class="fas fa-phone"></i>
-                        <p>0303-5665937</p>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <p>jmuqadas63@gmail.com</p>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <p>Green Town, Lahore Pakistan</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+        <section class="contact section-wrap" id="contact" aria-labelledby="contact-title"><div class="contact-topline"><span>07 / CONTACT</span><span>OPEN TO MEANINGFUL COLLABORATION</span></div><h2 id="contact-title">Have a good<br><span>idea?</span> Let's talk.</h2><a class="contact-cta" href="mailto:jmuqadas63@gmail.com">Start a conversation · jmuqadas63@gmail.com <span aria-hidden="true">↗</span></a><div class="contact-details"><a href="mailto:jmuqadas63@gmail.com">jmuqadas63@gmail.com</a><a href="tel:+923035665937">+92 303 5665937</a><span>LAHORE, PAKISTAN</span></div></section>
     </main>
-
-    <footer class="footer">
-        <p>&copy; 2024 Muqadas Jamil. All rights reserved.</p>
-    </footer>
-
-    <script src="script.js"></script>
+    <footer class="site-footer"><a class="wordmark" href="#home">MJ<span>.</span></a><span>© <span id="year"></span> MUQADAS JAMIL</span><a href="#home">BACK TO TOP ↑</a></footer>
+    <script type="module" src="portfolio.js"></script>
 </body>
-
 </html>
