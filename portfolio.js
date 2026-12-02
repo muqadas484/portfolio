@@ -31,7 +31,7 @@ navLinks.querySelectorAll('a').forEach((link) => {
 });
 
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-const revealTargets = document.querySelectorAll('.section-index, .about-layout, .section-heading, .strength-tile, .capability-layout, .tool-category, .experience-entry, .project-card, .education-layout, .contact');
+const revealTargets = document.querySelectorAll('.section-index, .about-layout, .section-heading, .strength-tile, .capability-layout, .tool-category, .experience-entry, .research-card, .project-card, .education-layout, .contact');
 const heroLetters = document.querySelectorAll('#hero-title .name-line');
 const roleRotator = document.querySelector('.role-rotator');
 
