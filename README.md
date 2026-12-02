@@ -13,3 +13,4 @@ The portfolio showcases professional experience, skills, and projects. It is bui
 - Skills & Expertise Section
 - Experience Timeline
 - Contact Information
+- Researches
